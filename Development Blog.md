@@ -35,3 +35,7 @@ Today I redesigned the assets/art in figma. I want the walk aniamtion to acutual
    ![Main Menu](Documentation/Screenshots/Play_Menu.png)
    <br><br>
    ![Main Menu](Documentation/Screenshots/Screenshot 2026-11-20 235622.png)
+
+## (11. December)
+Added Host Screen to logic. <br><br>
+![Main Menu](Documentation/Screenshots/Screenshot 2026-12-11 215316.png)
