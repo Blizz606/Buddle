@@ -34,13 +34,13 @@ Today I redesigned the assets/art in figma. I want the walk aniamtion to acutual
 3. It's 23:54 right now, so I wanted to commit this fast: I added the Lobby Code input which I designed in Figma. I also added a Main Font for Headings. AI helped me with the LobbyCodeInput. I guess I'm going to quit for today. But I want to impllement the Create Lobby tomorow. And somehow I'm not yet satisfied withg all the Ui styles, so maybe I will change it sometimes completly (I do this often, a bit too often..........). So lets start motivated tommorow.
    ![Main Menu](Documentation/Screenshots/Play_Menu.png)
    <br><br>
-   ![Main Menu](Documentation/Screenshots/Screenshot 2026-11-20 235622.png)
+   ![Main Menu](Documentation/Screenshots/Screenshot%202026-11-20%20235622.png)
 
 ## (11. December)
 Added Host Screen to logic. <br><br>
-![Main Menu](Documentation/Screenshots/Screenshot 2026-12-11 215316.png)
+![Main Menu](Documentation/Screenshots/Screenshot%202026-12-11%20215316.png)
 
 ## (12. December)
 1. I added the Field that should show the join code and the button to copy the code. Just need to implement multiplayer now
 
-![Main Menu](Documentation/Screenshots/Screenshot 2026-12-12 091238.png)
+![Main Menu](Documentation/Screenshots/Screenshot%202026-12-12%20091238.png)
