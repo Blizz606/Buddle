@@ -39,3 +39,6 @@ Today I redesigned the assets/art in figma. I want the walk aniamtion to acutual
 ## (11. December)
 Added Host Screen to logic. <br><br>
 ![Main Menu](Documentation/Screenshots/Screenshot 2026-12-11 215316.png)
+
+## (12. December)
+1. I added the Field that should show the join code and the button to copy the code. Just need to implement multiplayer now ......
